@@ -24,10 +24,8 @@ print("Imaginary part:", x.imag)
 ```
 
 ## Output
-##### Enter real part: 3
-##### Enter imaginary part: 4
-##### Complex number: (3+4j)
-##### Real part: 3.0
-##### Imaginary part: 4.0
+<img width="414" height="249" alt="image" src="https://github.com/user-attachments/assets/f84b2ef4-d2e5-4b7a-9b0d-ea363e497131" />
+
+
 ## Result
 Thus, the Python program to create a complex number and print its real and imaginary parts was executed and verified successfully.
