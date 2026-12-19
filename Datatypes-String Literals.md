@@ -14,7 +14,8 @@ men_stepped_on_the_moon = input("Enter a string: ")
 print(men_stepped_on_the_moon)
 ```
 ## Output
-##### Enter a string: Apollo 11
-##### Apollo 11
+<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/b9656fe8-0761-4eee-9511-601b5d3242fd" />
+
+
 ## Result
 Thus, the Python program to read and print a string was executed and verified successfully.
