@@ -27,9 +27,8 @@ print("c:", c)
 print("d:", d)
 ```
 ## Output
-##### a is False
-##### b is True
-##### c: 2
-##### d: 9
+<img width="297" height="165" alt="image" src="https://github.com/user-attachments/assets/9d276135-9da4-4489-a537-89db42c67cc4" />
+
+
 ## Result
 Thus, the Python program to evaluate and print boolean and arithmetic expressions was executed and verified successfully.
