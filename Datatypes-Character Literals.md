@@ -13,7 +13,8 @@ print('T')
 print('a')
 ```
 ## Output
-##### T
-##### a
+<img width="289" height="132" alt="image" src="https://github.com/user-attachments/assets/2b4607d7-2beb-46a6-bee0-151e364d35a7" />
+
+
 ## Result
 Thus, the Python program to print characters using character literals was executed and verified successfully.
